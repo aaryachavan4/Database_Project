@@ -73,4 +73,29 @@ Relevant MariaDB log lines:
 
 ## Known MariaDB bug
 
-With `innodb_encryption_threads = 4` (see `failure_results_threads4.md` and `crash_log_threads4.txt`), MariaDB crashed in scenario A with `InnoDB: Failing assertion: key_version != ENCRYPTION_KEY_VERSION_INVALID` in `fil0crypt.cc`. This matches the open MariaDB bug [MDEV-38141](https://jira.mariadb.org/browse/MDEV-38141): the same assertion, reproduced with the Hashicorp key management plugin, `innodb-encryption-threads=4` and `innodb-encryption-rotate-key-age=1`. The same assertion has also been reported before with other key plugins (e.g. [MDEV-9948](https://jira.mariadb.org/browse/MDEV-9948)).
+MariaDB crashes in scenario A when background encryption threads are on. We ran the same test (`vault_failure_test.py`, scenario A: Vault refuses access while MariaDB keeps running) with three values of `innodb_encryption_threads` on MariaDB 13.0.2. Everything else in the setup was the same.
+
+| | threads = 0 (default) | threads = 1 | threads = 4 |
+|---|---|---|---|
+| Run | 2026-11-24 (this file, above) | 2026-12-01 ([failure_results_threads1.md](failure_results_threads1.md)) | 2026-11-09 ([failure_results_threads4.md](failure_results_threads4.md)) |
+| MariaDB survives scenario A? | **Yes** | **No, crashed** | **No, crashed** |
+| Reads and writes at 30s / 61s / 91s | OK / OK / OK | FAIL / FAIL / FAIL (container not running) | FAIL / FAIL / FAIL (container not running) |
+| Create new table | OK at 30s, FAIL from 61s (key cache expired, Vault refuses) | FAIL (container not running) | FAIL (container not running) |
+| Crash log | none | [crash_log_threads1.txt](crash_log_threads1.txt) | [crash_log_threads4.txt](crash_log_threads4.txt) |
+| Assertion | none | `key_version != ENCRYPTION_KEY_VERSION_INVALID`, `fil0crypt.cc` line 538 | same |
+
+**What happens, from both crash logs:**
+
+1. The Vault policy is set to deny, so the plugin's key request gets `403 permission denied`.
+2. The plugin logs `Unable to get key data` and has no valid key version to return.
+3. A background encryption thread does not handle this. InnoDB hits the assertion `key_version != ENCRYPTION_KEY_VERSION_INVALID` in `fil0crypt.cc` and aborts with `signal 6`.
+
+**Conclusion:** the crash depends on background encryption threads being on at all, not on how many there are. One thread crashes exactly like four, and with zero threads MariaDB stays up and only new tables fail. Normal queries handle the missing key with an error, but the background thread hits an assertion instead. This matches the open MariaDB bug [MDEV-38141](https://jira.mariadb.org/browse/MDEV-38141) (same assertion, Hashicorp key management plugin, `innodb-encryption-threads=4`, `innodb-encryption-rotate-key-age=1`), and our runs show it already happens with a single thread. The same assertion has been reported before with other key plugins (e.g. [MDEV-9948](https://jira.mariadb.org/browse/MDEV-9948)).
+
+**Trade-off:** keeping `innodb_encryption_threads = 0` avoids the crash, but background threads are what re-encrypt existing pages after a key rotation. With 0 threads, a new key in Vault is not applied to data that is already on disk.
+
+**Limits of this comparison:**
+
+- The three runs were on different days.
+- The 2026-11-09 threads = 4 run was made with an earlier version of the script, which did not yet record the thread setting in its output. It also failed scenario B, most likely because that version did not restart MariaDB after the crash in A. On 2026-12-01 (threads = 1) the script restarted MariaDB after A, and B passed.
+- Scenario C, where MariaDB restarts while Vault refuses access, is a separate and expected behaviour: MariaDB refuses to start (`Aborting`) rather than run without its keys.

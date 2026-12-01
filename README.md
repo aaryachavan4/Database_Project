@@ -167,7 +167,7 @@ Detailed Vault setup instructions, verification commands, and rotation results a
 
 ## Part 4: Security Testing (Person 4: Aarya)
 
-This part checks whether the setup actually protects the data, and how it behaves during key rotation and when Vault fails. The tests ran on 2026-11-09, and the Vault failure test with encryption threads off was re-run on 2026-11-24, both against the full data set (10,000 customers, 50,000 accounts, 1,000,000 transactions). The full method, numbers and recommendations are in [security/README.md](security/README.md).
+This part checks whether the setup actually protects the data, and how it behaves during key rotation and when Vault fails. The tests ran on 2026-11-09, the Vault failure test with encryption threads off was re-run on 2026-11-24, both against the full data set (10,000 customers, 50,000 accounts, 1,000,000 transactions). The run with one encryption thread on 2026-12-01 used a fresh load with 500,000 transactions. The full method, numbers and recommendations are in [security/README.md](security/README.md).
 
 ### Findings
 
@@ -176,7 +176,7 @@ This part checks whether the setup actually protects the data, and how it behave
 | 1 | Table files on disk are unreadable without the key: 0 of 114 real values found in the encrypted `.ibd` files, against 77 of 77 in an unencrypted copy. | Confirms encryption works |
 | 2 | Key rotation under load: 0 failed queries across reads and writes, identical checksums before and after, and all rows written during the test were saved. | Confirms rotation works |
 | 3 | **One rotation does not re-encrypt existing data.** With `innodb_encryption_rotate_key_age = 1`, data stays on the old key until it is more than one version behind. A key that leaked can still read the data until a second rotation. | **High** |
-| 4 | **MariaDB crashes if Vault refuses access while background encryption threads are running** (InnoDB assertion, signal 6). These threads are what key rotation turns on. | **High** (availability) |
+| 4 | **MariaDB crashes if Vault refuses access while background encryption threads are running** (InnoDB assertion, signal 6). Tested with `innodb_encryption_threads` = 0, 1 and 4: only 0 survives, and 1 thread crashes the same way as 4. These threads are what key rotation turns on. Matches [MDEV-38141](https://jira.mariadb.org/browse/MDEV-38141). See the [threads 0 / 1 / 4 comparison](security/failure_results.md#known-mariadb-bug). | **High** (availability) |
 | 5 | With encryption threads off, MariaDB keeps serving reads and writes while Vault is down. Only operations that need a fresh key (creating a table) fail, and only when Vault actively refuses. | Good resilience |
 | 6 | MariaDB refuses to start without Vault ("fails closed"). It recovers in about 2 s with identical data once Vault is back. | Good security behaviour |
 
