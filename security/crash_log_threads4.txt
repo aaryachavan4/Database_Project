@@ -1,30 +1,437 @@
-2026-11-09 19:13:41 0 [Note] mariadbd: hashicorp: Key not found (key id: 2)
-2026-11-09 19:13:42 0 [Note] mariadbd: hashicorp: Key not found (key id: 2)
-2026-11-09 19:33:17 0 [Note] mariadbd: hashicorp: Key not found (key id: 2)
-2026-11-09 19:37:10 0 [Note] mariadbd: hashicorp: Key not found (key id: 2)
-2026-11-09 20:22:29 0 [Warning] mariadbd: hashicorp: Hashicorp server error: 403, response: {"errors":["1 error occurred:\n\t* permission denied\n\n"]}
-2026-11-09 20:22:29 0 [ERROR] mariadbd: hashicorp: Unable to get key data
-2026-11-09 20:22:29 0 [Warning] mariadbd: hashicorp: Hashicorp server error: 403, response: {"errors":["1 error occurred:\n\t* permission denied\n\n"]}
-2026-11-09 20:22:29 0 [ERROR] mariadbd: hashicorp: Unable to get key data
-2026-11-09 20:22:29 0xf7ff5e00efc0  InnoDB: Assertion failure in file ./storage/innobase/fil/fil0crypt.cc line 538
+2026-12-01 16:33:51+00:00 [Note] [Entrypoint]: Entrypoint script for MariaDB Server 1:13.0.2+maria~ubu2604 started.
+2026-12-01 16:33:51+00:00 [Warn] [Entrypoint]: /sys/fs/cgroup///memory.pressure not writable, functionality unavailable to MariaDB
+2026-12-01 16:33:51+00:00 [Note] [Entrypoint]: Switching to dedicated user 'mysql'
+2026-12-01 16:33:51+00:00 [Note] [Entrypoint]: Entrypoint script for MariaDB Server 1:13.0.2+maria~ubu2604 started.
+2026-12-01 16:33:51+00:00 [Note] [Entrypoint]: Initializing database files
+2026-12-01 16:33:51 0 [Warning] mariadbd: io_uring_queue_init() failed with EPERM: sysctl kernel.io_uring_disabled has the value 2, or 1 and the user of the process is not a member of sysctl kernel.io_uring_group. (see man 2 io_uring_setup).
+create_uring failed: falling back to libaio
+2026-12-01 16:33:53+00:00 [Note] [Entrypoint]: Database files initialized
+2026-12-01 16:33:53+00:00 [Note] [Entrypoint]: Starting temporary server
+2026-12-01 16:33:53+00:00 [Note] [Entrypoint]: Waiting for server startup
+2026-12-01 16:33:53 0 [Note] Starting MariaDB 13.0.2-MariaDB-ubu2604-log source revision 620a4b5624222048fece7fe1789978ae0675cae2 server_uid efR5yVwNDz10lVzCzE91F4JR2sg= as process 110
+2026-12-01 16:33:53 0 [Note] InnoDB: Compressed tables use zlib 1.3.1
+2026-12-01 16:33:53 0 [Note] InnoDB: Number of transaction pools: 1
+2026-12-01 16:33:53 0 [Note] InnoDB: Using ARMv8 crc32 + pmull instructions
+2026-12-01 16:33:53 0 [Warning] mariadbd: io_uring_queue_init() failed with EPERM: sysctl kernel.io_uring_disabled has the value 2, or 1 and the user of the process is not a member of sysctl kernel.io_uring_group. (see man 2 io_uring_setup).
+create_uring failed: falling back to libaio
+2026-12-01 16:33:53 0 [Note] InnoDB: Using Linux native AIO
+2026-12-01 16:33:53 0 [Note] InnoDB: innodb_buffer_pool_size_max=8388614m, innodb_buffer_pool_size=128m
+2026-12-01 16:33:53 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-01 16:33:53 0 [Note] InnoDB: File system buffers for log disabled (block size=512 bytes)
+2026-12-01 16:33:53 0 [Note] InnoDB: End of log at LSN=51073
+2026-12-01 16:33:53 0 [Note] InnoDB: Opened 3 undo tablespaces
+2026-12-01 16:33:53 0 [Note] InnoDB: 128 rollback segments in 3 undo tablespaces are active.
+2026-12-01 16:33:53 0 [Note] InnoDB: Setting file './ibtmp1' size to 12.000MiB. Physically writing the file full; Please wait ...
+2026-12-01 16:33:53 0 [Note] InnoDB: File './ibtmp1' size is now 12.000MiB.
+2026-12-01 16:33:53 0 [Note] InnoDB: log sequence number 51073; transaction id 14
+2026-12-01 16:33:53 0 [Note] InnoDB: Creating #1 encryption thread id 272676042108864 total threads 4.
+2026-12-01 16:33:53 0 [Note] InnoDB: Creating #2 encryption thread id 272676031623104 total threads 4.
+2026-12-01 16:33:53 0 [Note] InnoDB: Creating #3 encryption thread id 272676021137344 total threads 4.
+2026-12-01 16:33:53 0 [Note] InnoDB: Creating #4 encryption thread id 272676010651584 total threads 4.
+2026-12-01 16:33:53 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-01 16:33:53 0 [Note] Plugin 'wsrep-provider' is disabled.
+2026-12-01 16:33:53 0 [Note] mariadbd: hashicorp: Key not found (key id: 2)
+2026-12-01 16:33:53 0 [Note] Using encryption key id 1 for temporary files
+2026-12-01 16:33:53 0 [Note] mariadbd: Event Scheduler: Loaded 0 events
+2026-12-01 16:33:53 0 [Note] Replication not automatically started: --skip-slave-start was specified
+2026-12-01 16:33:53 0 [Note] mariadbd: ready for connections.
+Version: '13.0.2-MariaDB-ubu2604-log'  socket: '/run/mysqld/mysqld.sock'  port: 0  mariadb.org binary distribution
+2026-12-01 16:33:53 4 [Warning] Access denied for user 'root'@'localhost' (using password: YES)
+2026-12-01 16:33:54+00:00 [Note] [Entrypoint]: Temporary server started.
+2026-12-01 16:33:54+00:00 [Note] [Entrypoint]: Securing system users (equivalent to running mysql_secure_installation)
+
+2026-12-01 16:33:54+00:00 [Note] [Entrypoint]: Stopping temporary server
+2026-12-01 16:33:54 0 [Note] mariadbd (initiated by: unknown): Normal shutdown
+2026-12-01 16:33:54 0 [Note] InnoDB: FTS optimize thread exiting.
+2026-12-01 16:33:54 0 [Note] InnoDB: Starting shutdown...
+2026-12-01 16:33:54 0 [Note] InnoDB: Dumping buffer pool(s) to /var/lib/mysql/ib_buffer_pool
+2026-12-01 16:33:54 0 [Note] InnoDB: Buffer pool(s) dump completed at 261201 16:33:54
+2026-12-01 16:33:54 0 [Note] InnoDB: Removed temporary tablespace data file: "./ibtmp1"
+2026-12-01 16:33:54 0 [Note] Shutdown completed; log sequence number 51486; transaction id 15
+2026-12-01 16:33:54 0 [Note] mariadbd: Shutdown complete
+2026-12-01 16:33:54+00:00 [Note] [Entrypoint]: Temporary server stopped
+
+2026-12-01 16:33:54+00:00 [Note] [Entrypoint]: MariaDB init process done. Ready for start up.
+
+2026-12-01 16:33:54 0 [Note] Starting MariaDB 13.0.2-MariaDB-ubu2604-log source revision 620a4b5624222048fece7fe1789978ae0675cae2 server_uid efR5yVwNDz10lVzCzE91F4JR2sg= as process 1
+2026-12-01 16:33:54 0 [Note] InnoDB: Compressed tables use zlib 1.3.1
+2026-12-01 16:33:54 0 [Note] InnoDB: Number of transaction pools: 1
+2026-12-01 16:33:54 0 [Note] InnoDB: Using ARMv8 crc32 + pmull instructions
+2026-12-01 16:33:54 0 [Warning] mariadbd: io_uring_queue_init() failed with EPERM: sysctl kernel.io_uring_disabled has the value 2, or 1 and the user of the process is not a member of sysctl kernel.io_uring_group. (see man 2 io_uring_setup).
+create_uring failed: falling back to libaio
+2026-12-01 16:33:54 0 [Note] InnoDB: Using Linux native AIO
+2026-12-01 16:33:54 0 [Note] InnoDB: innodb_buffer_pool_size_max=8388608m, innodb_buffer_pool_size=128m
+2026-12-01 16:33:54 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-01 16:33:54 0 [Note] InnoDB: File system buffers for log disabled (block size=512 bytes)
+2026-12-01 16:33:54 0 [Note] InnoDB: End of log at LSN=51486
+2026-12-01 16:33:54 0 [Note] InnoDB: Opened 3 undo tablespaces
+2026-12-01 16:33:54 0 [Note] InnoDB: 128 rollback segments in 3 undo tablespaces are active.
+2026-12-01 16:33:54 0 [Note] InnoDB: Setting file './ibtmp1' size to 12.000MiB. Physically writing the file full; Please wait ...
+2026-12-01 16:33:54 0 [Note] InnoDB: File './ibtmp1' size is now 12.000MiB.
+2026-12-01 16:33:54 0 [Note] InnoDB: log sequence number 51486; transaction id 16
+2026-12-01 16:33:54 0 [Note] InnoDB: Creating #1 encryption thread id 272676713197504 total threads 4.
+2026-12-01 16:33:54 0 [Note] InnoDB: Creating #2 encryption thread id 272676692225984 total threads 4.
+2026-12-01 16:33:54 0 [Note] InnoDB: Loading buffer pool(s) from /var/lib/mysql/ib_buffer_pool
+2026-12-01 16:33:54 0 [Note] InnoDB: Creating #3 encryption thread id 272676681740224 total threads 4.
+2026-12-01 16:33:54 0 [Note] InnoDB: Creating #4 encryption thread id 272676532842432 total threads 4.
+2026-12-01 16:33:54 0 [Note] InnoDB: Buffer pool(s) load completed at 261201 16:33:54
+2026-12-01 16:33:54 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-01 16:33:54 0 [Note] Plugin 'wsrep-provider' is disabled.
+2026-12-01 16:33:54 0 [Note] mariadbd: hashicorp: Key not found (key id: 2)
+2026-12-01 16:33:54 0 [Note] Using encryption key id 1 for temporary files
+2026-12-01 16:33:54 0 [Note] Server socket created on IP: '0.0.0.0', port: '3306'.
+2026-12-01 16:33:54 0 [Note] Server socket created on IP: '::', port: '3306'.
+2026-12-01 16:33:54 0 [Note] mariadbd: Event Scheduler: Loaded 0 events
+2026-12-01 16:33:54 0 [Note] mariadbd: ready for connections.
+Version: '13.0.2-MariaDB-ubu2604-log'  socket: '/run/mysqld/mysqld.sock'  port: 3306  mariadb.org binary distribution
+2026-12-01 16:45:09 0 [Warning] mariadbd: hashicorp: Hashicorp server error: 403, response: {"errors":["1 error occurred:\n\t* permission denied\n\n"]}
+
+2026-12-01 16:45:09 0 [ERROR] mariadbd: hashicorp: Unable to get key data
+2026-12-01 16:45:09 0xf7ff7ea0efc0  InnoDB: Assertion failure in file ./storage/innobase/fil/fil0crypt.cc line 538
 InnoDB: Failing assertion: key_version != ENCRYPTION_KEY_VERSION_INVALID
+InnoDB: We intentionally generate a memory trap.
+InnoDB: Submit a detailed bug report to https://jira.mariadb.org/
 InnoDB: If you get repeated assertion failures or crashes, even
-261109 20:22:29 [ERROR] mariadbd got signal 6 ;
-2026-11-09 20:22:29 0xf7ff7560efc0  InnoDB: Assertion failure in file ./storage/innobase/fil/fil0crypt.cc line 538
+InnoDB: immediately after the mariadbd startup, there may be
+InnoDB: corruption in the InnoDB tablespace. Please refer to
+InnoDB: https://mariadb.com/docs/server/server-usage/storage-engines/innodb/innodb-troubleshooting/innodb-recovery-modes
+InnoDB: about forcing recovery.
+261201 16:45:09 [ERROR] mariadbd got signal 6 ;
+Sorry, we probably made a mistake, and this is a bug.
+
+Your assistance in bug reporting will enable us to fix this for the next release.
+To report this bug, see https://mariadb.com/docs/general-resources/community/community/bug-tracking/reporting-bugs about how to report
+a bug on https://jira.mariadb.org/.
+
+Please include the information from the server start above, to the end of the
+information below.
+
+Server version: 13.0.2-MariaDB-ubu2604-log source revision: 620a4b5624222048fece7fe1789978ae0675cae2
+
+The information page at https://mariadb.com/docs/server/reference/product-development/mariadb-fault-finding/how-to-produce-a-full-stack-trace-for-mariadbdcontains instructions to obtain a better version of the backtrace below.
+Following these instructions will help MariaDB developers provide a fix quicker.
+
+Attempting backtrace. Include this in the bug report.
+(note: Retrieving this information may fail)
+
+Thread pointer: 0x0
+stack_bottom = 0x0 thread_stack 0x49000
+2026-12-01 16:45:09 0 [Warning] mariadbd: hashicorp: Hashicorp server error: 403, response: {"errors":["1 error occurred:\n\t* permission denied\n\n"]}
+
+2026-12-01 16:45:09 0 [ERROR] mariadbd: hashicorp: Unable to get key data
+2026-12-01 16:45:09 0xffff8720efc0  InnoDB: Assertion failure in file ./storage/innobase/fil/fil0crypt.cc line 538
 InnoDB: Failing assertion: key_version != ENCRYPTION_KEY_VERSION_INVALID
+InnoDB: We intentionally generate a memory trap.
+InnoDB: Submit a detailed bug report to https://jira.mariadb.org/
 InnoDB: If you get repeated assertion failures or crashes, even
-2026-11-09 20:27:58 0 [Warning] mariadbd: hashicorp: Hashicorp server error: 403, response: {"errors":["1 error occurred:\n\t* permission denied\n\n"]}
-2026-11-09 20:27:58 0 [ERROR] mariadbd: hashicorp: Unable to get storage options for "http://host.docker.internal:8200/v1/sys/mounts/mariadb/tune"
-2026-11-09 20:27:58 0 [ERROR] Plugin 'hashicorp_key_management' init function returned error.
-2026-11-09 20:27:58 0 [ERROR] Plugin 'hashicorp_key_management' registration as a ENCRYPTION failed.
-2026-11-09 20:27:58 0 [ERROR] InnoDB: cannot enable encryption, encryption plugin is not available
-2026-11-09 20:27:58 0 [ERROR] Plugin 'InnoDB' registration as a STORAGE ENGINE failed.
-2026-11-09 20:27:58 0 [ERROR] Plugin 'hashicorp_key_management_cache' init function returned error.
-2026-11-09 20:27:58 0 [ERROR] Plugin 'hashicorp_key_management_cache' registration as a INFORMATION SCHEMA failed.
-2026-11-09 20:27:58 0 [ERROR] Failed to enable encryption of temporary files
-2026-11-09 20:27:58 0 [ERROR] Aborting
-2026-11-09 20:44:01 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=420938997
-2026-11-09 20:44:01 0 [Note] mariadbd: hashicorp: Key not found (key id: 2)
-2026-11-09 20:44:01 0 [Note] Recovering after a crash using tc.log
-2026-11-09 20:44:01 0 [Note] Starting table crash recovery...
-2026-11-09 20:44:01 0 [Note] Crash table recovery finished.
+InnoDB: immediately after the mariadbd startup, there may be
+InnoDB: corruption in the InnoDB tablespace. Please refer to
+InnoDB: https://mariadb.com/docs/server/server-usage/storage-engines/innodb/innodb-troubleshooting/innodb-recovery-modes
+InnoDB: about forcing recovery.
+2026-12-01 16:46:38+00:00 [Note] [Entrypoint]: Entrypoint script for MariaDB Server 1:13.0.2+maria~ubu2604 started.
+2026-12-01 16:46:38+00:00 [Warn] [Entrypoint]: /sys/fs/cgroup///memory.pressure not writable, functionality unavailable to MariaDB
+2026-12-01 16:46:38+00:00 [Note] [Entrypoint]: Switching to dedicated user 'mysql'
+2026-12-01 16:46:38+00:00 [Note] [Entrypoint]: Entrypoint script for MariaDB Server 1:13.0.2+maria~ubu2604 started.
+2026-12-01 16:46:38+00:00 [Note] [Entrypoint]: MariaDB upgrade not required
+2026-12-01 16:46:38 0 [Note] Starting MariaDB 13.0.2-MariaDB-ubu2604-log source revision 620a4b5624222048fece7fe1789978ae0675cae2 server_uid SHQVon96shB8NkKOlJDgbgyMPhg= as process 1
+2026-12-01 16:46:38 0 [Note] InnoDB: Compressed tables use zlib 1.3.1
+2026-12-01 16:46:38 0 [Note] InnoDB: Number of transaction pools: 1
+2026-12-01 16:46:38 0 [Note] InnoDB: Using ARMv8 crc32 + pmull instructions
+2026-12-01 16:46:38 0 [Warning] mariadbd: io_uring_queue_init() failed with EPERM: sysctl kernel.io_uring_disabled has the value 2, or 1 and the user of the process is not a member of sysctl kernel.io_uring_group. (see man 2 io_uring_setup).
+create_uring failed: falling back to libaio
+2026-12-01 16:46:38 0 [Note] InnoDB: Using Linux native AIO
+2026-12-01 16:46:38 0 [Note] InnoDB: innodb_buffer_pool_size_max=8388608m, innodb_buffer_pool_size=128m
+2026-12-01 16:46:38 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-01 16:46:38 0 [Note] InnoDB: File system buffers for log disabled (block size=512 bytes)
+2026-12-01 16:46:38 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=193035995
+2026-12-01 16:46:38 0 [Note] InnoDB: End of log at LSN=201552816
+2026-12-01 16:46:38 0 [Note] InnoDB: To recover: 381 pages
+2026-12-01 16:46:38 0 [Note] InnoDB: Last binlog file './mysql-bin.000002', position 231937172
+2026-12-01 16:46:38 0 [Note] InnoDB: Opened 3 undo tablespaces
+2026-12-01 16:46:38 0 [Note] InnoDB: 128 rollback segments in 3 undo tablespaces are active.
+2026-12-01 16:46:38 0 [Note] InnoDB: Removed temporary tablespace data file: "./ibtmp1"
+2026-12-01 16:46:38 0 [Note] InnoDB: Setting file './ibtmp1' size to 12.000MiB. Physically writing the file full; Please wait ...
+2026-12-01 16:46:38 0 [Note] InnoDB: File './ibtmp1' size is now 12.000MiB.
+2026-12-01 16:46:38 0 [Note] InnoDB: log sequence number 201552816; transaction id 147
+2026-12-01 16:46:38 0 [Note] InnoDB: Loading buffer pool(s) from /var/lib/mysql/ib_buffer_pool
+2026-12-01 16:46:38 0 [Note] InnoDB: Creating #1 encryption thread id 272677017284544 total threads 4.
+2026-12-01 16:46:38 0 [Note] InnoDB: Creating #2 encryption thread id 272676868386752 total threads 4.
+2026-12-01 16:46:38 0 [Note] InnoDB: Creating #3 encryption thread id 272676857900992 total threads 4.
+2026-12-01 16:46:38 0 [Note] InnoDB: Creating #4 encryption thread id 272676847415232 total threads 4.
+2026-12-01 16:46:38 0 [Note] InnoDB: Buffer pool(s) load completed at 261201 16:46:38
+2026-12-01 16:46:38 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-01 16:46:38 0 [Note] Plugin 'wsrep-provider' is disabled.
+2026-12-01 16:46:38 0 [Note] mariadbd: hashicorp: Key not found (key id: 2)
+2026-12-01 16:46:38 0 [Note] Using encryption key id 1 for temporary files
+2026-12-01 16:46:38 0 [Note] Recovering after a crash using mysql-bin
+2026-12-01 16:46:38 0 [Note] Starting table crash recovery...
+2026-12-01 16:46:38 0 [Note] Crash table recovery finished.
+2026-12-01 16:46:40 0 [Note] Server socket created on IP: '0.0.0.0', port: '3306'.
+2026-12-01 16:46:40 0 [Note] Server socket created on IP: '::', port: '3306'.
+2026-12-01 16:46:40 0 [Note] mariadbd: Event Scheduler: Loaded 0 events
+2026-12-01 16:46:40 0 [Note] mariadbd: ready for connections.
+Version: '13.0.2-MariaDB-ubu2604-log'  socket: '/run/mysqld/mysqld.sock'  port: 3306  mariadb.org binary distribution
+2026-12-01 16:48:12 0 [Note] mariadbd (initiated by: unknown): Normal shutdown
+2026-12-01 16:48:12 0 [Note] InnoDB: FTS optimize thread exiting.
+2026-12-01 16:48:12 0 [Note] InnoDB: Starting shutdown...
+2026-12-01 16:48:12 0 [Note] InnoDB: Dumping buffer pool(s) to /var/lib/mysql/ib_buffer_pool
+2026-12-01 16:48:12 0 [Note] InnoDB: Restricted to 2028 pages due to innodb_buf_pool_dump_pct=25
+2026-12-01 16:48:12 0 [Note] InnoDB: Buffer pool(s) dump completed at 261201 16:48:12
+2026-12-01 16:48:12 0 [Warning] mariadbd: hashicorp: Hashicorp server error: 403, response: {"errors":["1 error occurred:\n\t* permission denied\n\n"]}
+
+2026-12-01 16:48:12 0 [ERROR] mariadbd: hashicorp: Unable to get key data
+2026-12-01 16:48:12 0xffff9b20efc0  InnoDB: Assertion failure in file ./storage/innobase/fil/fil0crypt.cc line 538
+InnoDB: Failing assertion: key_version != ENCRYPTION_KEY_VERSION_INVALID
+InnoDB: We intentionally generate a memory trap.
+InnoDB: Submit a detailed bug report to https://jira.mariadb.org/
+InnoDB: If you get repeated assertion failures or crashes, even
+InnoDB: immediately after the mariadbd startup, there may be
+InnoDB: corruption in the InnoDB tablespace. Please refer to
+InnoDB: https://mariadb.com/docs/server/server-usage/storage-engines/innodb/innodb-troubleshooting/innodb-recovery-modes
+InnoDB: about forcing recovery.
+261201 16:48:12 [ERROR] mariadbd got signal 6 ;
+Sorry, we probably made a mistake, and this is a bug.
+
+Your assistance in bug reporting will enable us to fix this for the next release.
+To report this bug, see https://mariadb.com/docs/general-resources/community/community/bug-tracking/reporting-bugs about how to report
+a bug on https://jira.mariadb.org/.
+
+Please include the information from the server start above, to the end of the
+information below.
+
+Server version: 13.0.2-MariaDB-ubu2604-log source revision: 620a4b5624222048fece7fe1789978ae0675cae2
+
+The information page at https://mariadb.com/docs/server/reference/product-development/mariadb-fault-finding/how-to-produce-a-full-stack-trace-for-mariadbdcontains instructions to obtain a better version of the backtrace below.
+Following these instructions will help MariaDB developers provide a fix quicker.
+
+Attempting backtrace. Include this in the bug report.
+(note: Retrieving this information may fail)
+
+Thread pointer: 0x0
+stack_bottom = 0x0 thread_stack 0x49000
+Printing to addr2line failed
+mariadbd(my_print_stacktrace+0x30) [0xaaaac5a43458]
+mariadbd(handle_fatal_signal+0x38c) [0xaaaac55b47b0]
+linux-vdso.so.1(__kernel_rt_sigreturn+0x0) [0xffffb87897a0]
+/usr/lib/aarch64-linux-gnu/libc.so.6(+0x8e0fc) [0xffffb76be0fc]
+/usr/lib/aarch64-linux-gnu/libc.so.6(gsignal+0x1c) [0xffffb76685fc]
+/usr/lib/aarch64-linux-gnu/libc.so.6(abort+0x2c) [0xffffb7652720]
+mariadbd(+0x6bed28) [0xaaaac50eed28]
+mariadbd(+0xf6a0a8) [0xaaaac599a0a8]
+mariadbd(+0xf4d024) [0xaaaac597d024]
+mariadbd(+0xf4d65c) [0xaaaac597d65c]
+mariadbd(+0xf4dc44) [0xaaaac597dc44]
+mariadbd(+0xf4eccc) [0xaaaac597eccc]
+mariadbd(+0x6c2a70) [0xaaaac50f2a70]
+mariadbd(+0xf4f8e0) [0xaaaac597f8e0]
+/usr/lib/aarch64-linux-gnu/libstdc++.so.6(+0xe7860) [0xffffb78e7860]
+/usr/lib/aarch64-linux-gnu/libc.so.6(+0x8c248) [0xffffb76bc248]
+/usr/lib/aarch64-linux-gnu/libc.so.6(+0xf692c) [0xffffb772692c]
+Writing a core file...
+Working directory at /var/lib/mysql
+Resource Limits (excludes unlimited resources):
+Limit                     Soft Limit           Hard Limit           Units     
+Max stack size            8388608              unlimited            bytes     
+Max core file size        0                    unlimited            bytes     
+Max open files            1048576              1048576              files     
+Max pending signals       31324                31324                signals   
+Max msgqueue size         819200               819200               bytes     
+Max nice priority         0                    0                    
+Max realtime priority     0                    0                    
+Core pattern: core
+
+Kernel version: Linux version 6.10.14-linuxkit (root@buildkitsandbox) (gcc (Alpine 13.2.1_git20240309) 13.2.1 20240309, GNU ld (GNU Binutils) 2.42) #1 SMP Tue Oct 14 07:32:13 UTC 2025
+
+2026-12-01 16:48:13+00:00 [Note] [Entrypoint]: Entrypoint script for MariaDB Server 1:13.0.2+maria~ubu2604 started.
+2026-12-01 16:48:13+00:00 [Warn] [Entrypoint]: /sys/fs/cgroup///memory.pressure not writable, functionality unavailable to MariaDB
+2026-12-01 16:48:13+00:00 [Note] [Entrypoint]: Switching to dedicated user 'mysql'
+2026-12-01 16:48:13+00:00 [Note] [Entrypoint]: Entrypoint script for MariaDB Server 1:13.0.2+maria~ubu2604 started.
+2026-12-01 16:48:13+00:00 [Note] [Entrypoint]: MariaDB upgrade not required
+2026-12-01 16:48:13 0 [Note] Starting MariaDB 13.0.2-MariaDB-ubu2604-log source revision 620a4b5624222048fece7fe1789978ae0675cae2 server_uid jE6Ene2bmFvcA/yok2IgxtN/1UI= as process 1
+2026-12-01 16:48:13 0 [Warning] mariadbd: hashicorp: Hashicorp server error: 403, response: {"errors":["1 error occurred:\n\t* permission denied\n\n"]}
+
+2026-12-01 16:48:13 0 [ERROR] mariadbd: hashicorp: Unable to get storage options for "http://host.docker.internal:8200/v1/sys/mounts/mariadb/tune"
+2026-12-01 16:48:13 0 [ERROR] Plugin 'hashicorp_key_management' init function returned error.
+2026-12-01 16:48:13 0 [ERROR] Plugin 'hashicorp_key_management' registration as a ENCRYPTION failed.
+2026-12-01 16:48:13 0 [ERROR] InnoDB: cannot enable encryption, encryption plugin is not available
+2026-12-01 16:48:13 0 [ERROR] Plugin 'InnoDB' registration as a STORAGE ENGINE failed.
+2026-12-01 16:48:13 0 [ERROR] Plugin 'hashicorp_key_management_cache' init function returned error.
+2026-12-01 16:48:13 0 [ERROR] Plugin 'hashicorp_key_management_cache' registration as a INFORMATION SCHEMA failed.
+2026-12-01 16:48:13 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-01 16:48:13 0 [Note] Plugin 'wsrep-provider' is disabled.
+2026-12-01 16:48:13 0 [ERROR] Failed to enable encryption of temporary files
+2026-12-01 16:48:13 0 [ERROR] Aborting
+2026-12-01 16:49:14+00:00 [Note] [Entrypoint]: Entrypoint script for MariaDB Server 1:13.0.2+maria~ubu2604 started.
+2026-12-01 16:49:14+00:00 [Warn] [Entrypoint]: /sys/fs/cgroup///memory.pressure not writable, functionality unavailable to MariaDB
+2026-12-01 16:49:14+00:00 [Note] [Entrypoint]: Switching to dedicated user 'mysql'
+2026-12-01 16:49:14+00:00 [Note] [Entrypoint]: Entrypoint script for MariaDB Server 1:13.0.2+maria~ubu2604 started.
+2026-12-01 16:49:14+00:00 [Note] [Entrypoint]: MariaDB upgrade not required
+2026-12-01 16:49:14 0 [Note] Starting MariaDB 13.0.2-MariaDB-ubu2604-log source revision 620a4b5624222048fece7fe1789978ae0675cae2 server_uid 6Cxvx64ifLs20LdiJ+QElkqIxQA= as process 1
+2026-12-01 16:49:14 0 [Note] InnoDB: Compressed tables use zlib 1.3.1
+2026-12-01 16:49:14 0 [Note] InnoDB: Number of transaction pools: 1
+2026-12-01 16:49:14 0 [Note] InnoDB: Using ARMv8 crc32 + pmull instructions
+2026-12-01 16:49:14 0 [Warning] mariadbd: io_uring_queue_init() failed with EPERM: sysctl kernel.io_uring_disabled has the value 2, or 1 and the user of the process is not a member of sysctl kernel.io_uring_group. (see man 2 io_uring_setup).
+create_uring failed: falling back to libaio
+2026-12-01 16:49:14 0 [Note] InnoDB: Using Linux native AIO
+2026-12-01 16:49:14 0 [Note] InnoDB: innodb_buffer_pool_size_max=8388608m, innodb_buffer_pool_size=128m
+2026-12-01 16:49:14 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-01 16:49:14 0 [Note] InnoDB: File system buffers for log disabled (block size=512 bytes)
+2026-12-01 16:49:14 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=193035995
+2026-12-01 16:49:14 0 [Note] InnoDB: End of log at LSN=201572609
+2026-12-01 16:49:14 0 [Note] InnoDB: To recover: 399 pages
+2026-12-01 16:49:14 0 [Note] InnoDB: Last binlog file './mysql-bin.000003', position 2708
+2026-12-01 16:49:14 0 [Note] InnoDB: Opened 3 undo tablespaces
+2026-12-01 16:49:14 0 [Note] InnoDB: 128 rollback segments in 3 undo tablespaces are active.
+2026-12-01 16:49:14 0 [Note] InnoDB: Removed temporary tablespace data file: "./ibtmp1"
+2026-12-01 16:49:14 0 [Note] InnoDB: Setting file './ibtmp1' size to 12.000MiB. Physically writing the file full; Please wait ...
+2026-12-01 16:49:14 0 [Note] InnoDB: File './ibtmp1' size is now 12.000MiB.
+2026-12-01 16:49:14 0 [Note] InnoDB: log sequence number 201572609; transaction id 189
+2026-12-01 16:49:14 0 [Note] InnoDB: Loading buffer pool(s) from /var/lib/mysql/ib_buffer_pool
+2026-12-01 16:49:14 0 [Note] InnoDB: Creating #1 encryption thread id 272676356681664 total threads 4.
+2026-12-01 16:49:14 0 [Note] InnoDB: Creating #2 encryption thread id 272676346195904 total threads 4.
+2026-12-01 16:49:14 0 [Note] InnoDB: Creating #3 encryption thread id 272676197298112 total threads 4.
+2026-12-01 16:49:14 0 [Note] InnoDB: Creating #4 encryption thread id 272676186812352 total threads 4.
+2026-12-01 16:49:14 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-01 16:49:14 0 [Note] Plugin 'wsrep-provider' is disabled.
+2026-12-01 16:49:14 0 [Note] InnoDB: Buffer pool(s) load completed at 261201 16:49:14
+2026-12-01 16:49:14 0 [Note] mariadbd: hashicorp: Key not found (key id: 2)
+2026-12-01 16:49:14 0 [Note] Using encryption key id 1 for temporary files
+2026-12-01 16:49:15 0 [Note] Server socket created on IP: '0.0.0.0', port: '3306'.
+2026-12-01 16:49:15 0 [Note] Server socket created on IP: '::', port: '3306'.
+2026-12-01 16:49:15 0 [Note] mariadbd: Event Scheduler: Loaded 0 events
+2026-12-01 16:49:15 0 [Note] mariadbd: ready for connections.
+Version: '13.0.2-MariaDB-ubu2604-log'  socket: '/run/mysqld/mysqld.sock'  port: 3306  mariadb.org binary distribution
+2026-12-01 16:52:46 39 [Warning] mariadbd: hashicorp: Hashicorp server error: 403, response: {"errors":["1 error occurred:\n\t* permission denied\n\n"]}
+
+2026-12-01 16:53:16 45 [Warning] mariadbd: hashicorp: Hashicorp server error: 403, response: {"errors":["1 error occurred:\n\t* permission denied\n\n"]}
+
+2026-12-01 16:54:49 0 [Note] mariadbd (initiated by: unknown): Normal shutdown
+2026-12-01 16:54:49 0 [Note] InnoDB: FTS optimize thread exiting.
+2026-12-01 16:54:49 0 [Note] InnoDB: Starting shutdown...
+2026-12-01 16:54:49 0 [Note] InnoDB: Dumping buffer pool(s) to /var/lib/mysql/ib_buffer_pool
+2026-12-01 16:54:49 0 [Note] InnoDB: Restricted to 2028 pages due to innodb_buf_pool_dump_pct=25
+2026-12-01 16:54:49 0 [Note] InnoDB: Buffer pool(s) dump completed at 261201 16:54:49
+2026-12-01 16:54:49 0 [Warning] mariadbd: hashicorp: Hashicorp server error: 403, response: {"errors":["1 error occurred:\n\t* permission denied\n\n"]}
+
+2026-12-01 16:54:49 0 [ERROR] mariadbd: hashicorp: Unable to get key data
+2026-12-01 16:54:49 0xffff8900efc0  InnoDB: Assertion failure in file ./storage/innobase/fil/fil0crypt.cc line 538
+InnoDB: Failing assertion: key_version != ENCRYPTION_KEY_VERSION_INVALID
+InnoDB: We intentionally generate a memory trap.
+InnoDB: Submit a detailed bug report to https://jira.mariadb.org/
+InnoDB: If you get repeated assertion failures or crashes, even
+InnoDB: immediately after the mariadbd startup, there may be
+InnoDB: corruption in the InnoDB tablespace. Please refer to
+InnoDB: https://mariadb.com/docs/server/server-usage/storage-engines/innodb/innodb-troubleshooting/innodb-recovery-modes
+InnoDB: about forcing recovery.
+261201 16:54:49 [ERROR] mariadbd got signal 6 ;
+Sorry, we probably made a mistake, and this is a bug.
+
+Your assistance in bug reporting will enable us to fix this for the next release.
+To report this bug, see https://mariadb.com/docs/general-resources/community/community/bug-tracking/reporting-bugs about how to report
+a bug on https://jira.mariadb.org/.
+
+Please include the information from the server start above, to the end of the
+information below.
+
+Server version: 13.0.2-MariaDB-ubu2604-log source revision: 620a4b5624222048fece7fe1789978ae0675cae2
+
+The information page at https://mariadb.com/docs/server/reference/product-development/mariadb-fault-finding/how-to-produce-a-full-stack-trace-for-mariadbdcontains instructions to obtain a better version of the backtrace below.
+Following these instructions will help MariaDB developers provide a fix quicker.
+
+Attempting backtrace. Include this in the bug report.
+(note: Retrieving this information may fail)
+
+Thread pointer: 0x0
+stack_bottom = 0x0 thread_stack 0x49000
+Printing to addr2line failed
+mariadbd(my_print_stacktrace+0x30) [0xaaaaabb13458]
+mariadbd(handle_fatal_signal+0x38c) [0xaaaaab6847b0]
+linux-vdso.so.1(__kernel_rt_sigreturn+0x0) [0xffff9a5337a0]
+/usr/lib/aarch64-linux-gnu/libc.so.6(+0x8e0fc) [0xffff994be0fc]
+/usr/lib/aarch64-linux-gnu/libc.so.6(gsignal+0x1c) [0xffff994685fc]
+/usr/lib/aarch64-linux-gnu/libc.so.6(abort+0x2c) [0xffff99452720]
+mariadbd(+0x6bed28) [0xaaaaab1bed28]
+mariadbd(+0xf6a0a8) [0xaaaaaba6a0a8]
+mariadbd(+0xf4d024) [0xaaaaaba4d024]
+mariadbd(+0xf4d65c) [0xaaaaaba4d65c]
+mariadbd(+0xf4dc44) [0xaaaaaba4dc44]
+mariadbd(+0xf4eccc) [0xaaaaaba4eccc]
+mariadbd(+0x6c2a70) [0xaaaaab1c2a70]
+mariadbd(+0xf4f8e0) [0xaaaaaba4f8e0]
+/usr/lib/aarch64-linux-gnu/libstdc++.so.6(+0xe7860) [0xffff996e7860]
+/usr/lib/aarch64-linux-gnu/libc.so.6(+0x8c248) [0xffff994bc248]
+/usr/lib/aarch64-linux-gnu/libc.so.6(+0xf692c) [0xffff9952692c]
+Writing a core file...
+Working directory at /var/lib/mysql
+Resource Limits (excludes unlimited resources):
+Limit                     Soft Limit           Hard Limit           Units     
+Max stack size            8388608              unlimited            bytes     
+Max core file size        0                    unlimited            bytes     
+Max open files            1048576              1048576              files     
+Max pending signals       31324                31324                signals   
+Max msgqueue size         819200               819200               bytes     
+Max nice priority         0                    0                    
+Max realtime priority     0                    0                    
+Core pattern: core
+
+Kernel version: Linux version 6.10.14-linuxkit (root@buildkitsandbox) (gcc (Alpine 13.2.1_git20240309) 13.2.1 20240309, GNU ld (GNU Binutils) 2.42) #1 SMP Tue Oct 14 07:32:13 UTC 2025
+
+2026-12-01 16:54:50+00:00 [Note] [Entrypoint]: Entrypoint script for MariaDB Server 1:13.0.2+maria~ubu2604 started.
+2026-12-01 16:54:50+00:00 [Warn] [Entrypoint]: /sys/fs/cgroup///memory.pressure not writable, functionality unavailable to MariaDB
+2026-12-01 16:54:50+00:00 [Note] [Entrypoint]: Switching to dedicated user 'mysql'
+2026-12-01 16:54:50+00:00 [Note] [Entrypoint]: Entrypoint script for MariaDB Server 1:13.0.2+maria~ubu2604 started.
+2026-12-01 16:54:50+00:00 [Note] [Entrypoint]: MariaDB upgrade not required
+2026-12-01 16:54:50 0 [Note] Starting MariaDB 13.0.2-MariaDB-ubu2604-log source revision 620a4b5624222048fece7fe1789978ae0675cae2 server_uid JDoUlNuTSVddY4IA31VK+1E8eXI= as process 1
+2026-12-01 16:54:50 0 [Warning] mariadbd: hashicorp: Hashicorp server error: 403, response: {"errors":["1 error occurred:\n\t* permission denied\n\n"]}
+
+2026-12-01 16:54:50 0 [ERROR] mariadbd: hashicorp: Unable to get storage options for "http://host.docker.internal:8200/v1/sys/mounts/mariadb/tune"
+2026-12-01 16:54:50 0 [ERROR] Plugin 'hashicorp_key_management' init function returned error.
+2026-12-01 16:54:50 0 [ERROR] Plugin 'hashicorp_key_management' registration as a ENCRYPTION failed.
+2026-12-01 16:54:50 0 [ERROR] InnoDB: cannot enable encryption, encryption plugin is not available
+2026-12-01 16:54:50 0 [ERROR] Plugin 'InnoDB' registration as a STORAGE ENGINE failed.
+2026-12-01 16:54:50 0 [ERROR] Plugin 'hashicorp_key_management_cache' init function returned error.
+2026-12-01 16:54:50 0 [ERROR] Plugin 'hashicorp_key_management_cache' registration as a INFORMATION SCHEMA failed.
+2026-12-01 16:54:50 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-01 16:54:50 0 [Note] Plugin 'wsrep-provider' is disabled.
+2026-12-01 16:54:50 0 [ERROR] Failed to enable encryption of temporary files
+2026-12-01 16:54:50 0 [ERROR] Aborting
+2026-12-01 16:55:51+00:00 [Note] [Entrypoint]: Entrypoint script for MariaDB Server 1:13.0.2+maria~ubu2604 started.
+2026-12-01 16:55:52+00:00 [Warn] [Entrypoint]: /sys/fs/cgroup///memory.pressure not writable, functionality unavailable to MariaDB
+2026-12-01 16:55:52+00:00 [Note] [Entrypoint]: Switching to dedicated user 'mysql'
+2026-12-01 16:55:52+00:00 [Note] [Entrypoint]: Entrypoint script for MariaDB Server 1:13.0.2+maria~ubu2604 started.
+2026-12-01 16:55:52+00:00 [Note] [Entrypoint]: MariaDB upgrade not required
+2026-12-01 16:55:52 0 [Note] Starting MariaDB 13.0.2-MariaDB-ubu2604-log source revision 620a4b5624222048fece7fe1789978ae0675cae2 server_uid NluvQWF2bDVyvBs6T0528wJWMUY= as process 1
+2026-12-01 16:55:52 0 [Note] InnoDB: Compressed tables use zlib 1.3.1
+2026-12-01 16:55:52 0 [Note] InnoDB: Number of transaction pools: 1
+2026-12-01 16:55:52 0 [Note] InnoDB: Using ARMv8 crc32 + pmull instructions
+2026-12-01 16:55:52 0 [Warning] mariadbd: io_uring_queue_init() failed with EPERM: sysctl kernel.io_uring_disabled has the value 2, or 1 and the user of the process is not a member of sysctl kernel.io_uring_group. (see man 2 io_uring_setup).
+create_uring failed: falling back to libaio
+2026-12-01 16:55:52 0 [Note] InnoDB: Using Linux native AIO
+2026-12-01 16:55:52 0 [Note] InnoDB: innodb_buffer_pool_size_max=8388614m, innodb_buffer_pool_size=128m
+2026-12-01 16:55:52 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-01 16:55:52 0 [Note] InnoDB: File system buffers for log disabled (block size=512 bytes)
+2026-12-01 16:55:52 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=193035995
+2026-12-01 16:55:52 0 [Note] InnoDB: End of log at LSN=201618375
+2026-12-01 16:55:52 0 [Note] InnoDB: To recover: 425 pages
+2026-12-01 16:55:52 0 [Note] InnoDB: Last binlog file './mysql-bin.000004', position 6820
+2026-12-01 16:55:52 0 [Note] InnoDB: Opened 3 undo tablespaces
+2026-12-01 16:55:52 0 [Note] InnoDB: 128 rollback segments in 3 undo tablespaces are active.
+2026-12-01 16:55:52 0 [Note] InnoDB: Removed temporary tablespace data file: "./ibtmp1"
+2026-12-01 16:55:52 0 [Note] InnoDB: Setting file './ibtmp1' size to 12.000MiB. Physically writing the file full; Please wait ...
+2026-12-01 16:55:52 0 [Note] InnoDB: File './ibtmp1' size is now 12.000MiB.
+2026-12-01 16:55:52 0 [Note] InnoDB: log sequence number 201618375; transaction id 277
+2026-12-01 16:55:52 0 [Note] InnoDB: Loading buffer pool(s) from /var/lib/mysql/ib_buffer_pool
+2026-12-01 16:55:52 0 [Note] InnoDB: Creating #1 encryption thread id 272676935495616 total threads 4.
+2026-12-01 16:55:52 0 [Note] InnoDB: Creating #2 encryption thread id 272676925009856 total threads 4.
+2026-12-01 16:55:52 0 [Note] InnoDB: Creating #3 encryption thread id 272676914524096 total threads 4.
+2026-12-01 16:55:52 0 [Note] InnoDB: Creating #4 encryption thread id 272676904038336 total threads 4.
+2026-12-01 16:55:52 0 [Note] InnoDB: Buffer pool(s) load completed at 261201 16:55:52
+2026-12-01 16:55:52 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-01 16:55:52 0 [Note] Plugin 'wsrep-provider' is disabled.
+2026-12-01 16:55:52 0 [Note] mariadbd: hashicorp: Key not found (key id: 2)
+2026-12-01 16:55:52 0 [Note] Using encryption key id 1 for temporary files
+2026-12-01 16:55:52 0 [Note] Server socket created on IP: '0.0.0.0', port: '3306'.
+2026-12-01 16:55:52 0 [Note] Server socket created on IP: '::', port: '3306'.
+2026-12-01 16:55:52 0 [Note] mariadbd: Event Scheduler: Loaded 0 events
+2026-12-01 16:55:52 0 [Note] mariadbd: ready for connections.
+Version: '13.0.2-MariaDB-ubu2604-log'  socket: '/run/mysqld/mysqld.sock'  port: 3306  mariadb.org binary distribution
