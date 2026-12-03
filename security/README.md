@@ -2,7 +2,7 @@
 
 Person 4 (Security Owner). This folder tests whether the MariaDB + HashiCorp Vault setup from `mariadb/` and `vault/` actually protects the data, and how it behaves during key rotation and Vault failures.
 
-Tests 1 and 2 and the threads = 4 run of Test 3 were run on 2026-11-09. The threads = 0 run of Test 3 (`failure_results.md`) was re-run on 2026-11-24 on a freshly started container, so that scenario B starts with MariaDB running. All runs used the project setup (MariaDB in Docker, Vault on the host, 10,000 customers / 50,000 accounts / 1,000,000 transactions).
+Tests 1 and 2 and the threads = 4 run of Test 3 were run on 2026-11-09. The threads = 0 run of Test 3 (`failure_results.md`) was re-run on 2026-11-24 on a freshly started container, so that scenario B starts with MariaDB running. All runs used the project setup (MariaDB in Docker, Vault on the host, 10,000 customers / 50,000 accounts). The 2026-11-09 runs used 1,000,000 transactions, and the 2026-11-24 re-run used 500,000 transactions.
 
 ## Summary of findings
 

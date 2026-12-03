@@ -81,7 +81,7 @@ Each person ran the tests on their own Vault, so the version numbers in each par
 
 **How the work was done:**
 - Everything runs in Docker on macOS (Docker Desktop) and WSL2 Ubuntu. The database and Vault are separate from the containers, and MariaDB reads its key from Vault at startup.
-- The data is generated with Faker: 10,000 customers, 50,000 accounts and 1,000,000 transactions.
+- The data is generated with Faker: 10,000 customers, 50,000 accounts and 500,000 transactions.
 - Rotation was measured with `continuous_writes.py` (Zoya) and `security/key_rotation_test.py` (Aarya), each with reads and writes running.
 - Vault failures were simulated without stopping Vault, by denying MariaDB's policy or disconnecting its container from the network (`security/vault_failure_test.py`).
 
@@ -91,7 +91,7 @@ The database runs MariaDB 13.0.2 in Docker, with the HashiCorp Vault key managem
 
 - `customers`: personal details, including SSN (sensitive)
 - `accounts`: account numbers and balances (sensitive)
-- `transactions`: amounts, merchants and dates (sensitive, 1,000,000 rows)
+- `transactions`: amounts, merchants and dates (sensitive, 500,000 rows)
 
 ### Schema design
 
@@ -165,9 +165,11 @@ This confirmed successful Vault integration and online key rotation.
 
 Detailed Vault setup instructions, verification commands, and rotation results are available in `vault/README.md`.
 
+## Part 3: Performance (Person 3: Lilian)
+
 ## Part 4: Security Testing (Person 4: Aarya)
 
-This part checks whether the setup actually protects the data, and how it behaves during key rotation and when Vault fails. The tests ran on 2026-11-09, the Vault failure test with encryption threads off was re-run on 2026-11-24, both against the full data set (10,000 customers, 50,000 accounts, 1,000,000 transactions). The encryption-thread runs on 2026-12-01 (1 and 4 threads) used a fresh load with 500,000 transactions. The full method, numbers and recommendations are in [security/README.md](security/README.md).
+This part checks whether the setup actually protects the data, and how it behaves during key rotation and when Vault fails. The tests on 2026-11-09 used 10,000 customers, 50,000 accounts and 1,000,000 transactions, while the Vault failure re-run on 2026-11-24 and the encryption-thread runs on 2026-12-01 (1 and 4 threads) used fresh loads with 500,000 transactions. The full method, numbers and recommendations are in [security/README.md](security/README.md).
 
 ### Findings
 
