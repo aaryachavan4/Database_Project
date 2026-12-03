@@ -147,7 +147,7 @@ This displays key versions without displaying the secret key value.
 The setup script creates the initial key using:
 
 ```bash
-openssl rand -hex 32
+openssl rand -hex 16
 ```
 
 This provides a 32-byte encryption key.
@@ -195,7 +195,7 @@ hashicorp-key-management-caching-enabled=ON
 
 The Vault token is not stored inside `hashicorp.cnf`.
 
-Instead, it is passed to the MariaDB container using the `VAULT_TOKEN` environment variable.
+Instead, it is passed to the MariaDB container using the `MARIADB_VAULT_TOKEN` environment variable.
 
 The restricted token is created by `vault/setup.sh` and exported locally as:
 
@@ -298,7 +298,7 @@ The workflow successfully:
 - built the MariaDB Docker image;
 - loaded 10,000 customers;
 - loaded 50,000 accounts;
-- loaded 1,000,000 transactions;
+- loaded 500,000 transactions;
 - verified that the HashiCorp plugin was active;
 - confirmed that the three project tablespaces were encrypted;
 - passed the connection test.
