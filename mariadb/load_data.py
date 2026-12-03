@@ -61,7 +61,7 @@ if len(account_ids) == 0:
     conn.close()
     exit(1)
 
-print(f"Loading transactions (1M rows, using {len(account_ids)} account IDs)...")
+print(f"Loading transactions (500,000 rows, using {len(account_ids)} account IDs)...")
 merchants = ['Starbucks', 'Amazon', 'Walmart', 'Target', 'Apple', 'Netflix', 'Uber', 'PayPal', 'Best Buy', 'Whole Foods']
 
 for i in range(500000):
