@@ -289,7 +289,7 @@ A successful test should report all checks as passing.
 
 ## WSL2 Verification
 
-A complete WSL2 Ubuntu run was verified on November 18, 2026.
+A complete WSL2 Ubuntu run was verified on 26 November 2026.
 
 The workflow successfully:
 
