@@ -1,0 +1,28 @@
+mode,query,category,baseline_ms,baseline_sd,encrypted_ms,encrypted_sd,overhead_pct,ci_low_pct,ci_high_pct,significant,runs
+hot,q1_count_customers,small scan,2.1293,0.4132,2.2711,0.6832,6.6604,-13.3918,30.9426,False,10
+hot,q2_customer_by_pk,point lookup,0.3273,0.0362,0.3363,0.102,2.7589,-12.793,24.9171,False,10
+hot,q3_accounts_of_customer,index lookup,0.3862,0.0448,0.4335,0.0606,12.2547,0.8724,25.0934,True,10
+hot,q4_transactions_of_account,index lookup,0.7189,0.1026,0.7059,0.1141,-1.8042,-13.2882,11.6495,False,10
+hot,q5_sum_amount,full scan 1M,213.6356,10.334,224.6391,20.7602,5.1505,-0.7358,11.9804,False,10
+hot,q6_join_txn_account,join,7.3177,0.5816,7.177,0.3998,-1.9233,-7.1933,4.149,False,10
+hot,q7_group_by_merchant,aggregate 1M,896.538,44.3588,896.9064,36.2003,0.0411,-3.6031,3.8722,False,10
+hot,q8_count_distinct_desc,temp files 1M,2868.0608,157.3195,4195.0908,122.5913,46.2692,40.4434,51.0359,True,10
+hot,w1_insert_commit,write,0.8871,0.0898,1.0148,0.1825,14.4036,1.9645,29.168,True,10
+hot,w2_update_by_pk,write,0.5764,0.074,0.6206,0.0983,7.6596,-4.9364,20.9623,False,10
+hot,w3_insert_batch_1000,bulk write,961.6304,151.7462,998.3893,104.4409,3.8226,-7.0038,16.2297,False,10
+cold,q1_count_customers,small scan,12.7102,2.9969,19.9957,13.837,57.3203,5.5582,136.3947,True,10
+cold,q2_customer_by_pk,point lookup,0.4479,0.2571,0.3805,0.129,-15.0463,-42.1032,27.6475,False,10
+cold,q3_accounts_of_customer,index lookup,1.2737,0.271,1.3223,0.1393,3.8173,-10.1297,18.5823,False,10
+cold,q4_transactions_of_account,index lookup,5.0291,0.9267,5.3094,0.8466,5.574,-8.8527,21.7845,False,10
+cold,q5_sum_amount,full scan 1M,510.4481,65.1204,506.6441,42.6363,-0.7452,-9.5768,8.5328,False,10
+cold,q6_join_txn_account,join,188.3379,22.3662,174.7813,17.7648,-7.198,-15.3579,1.3455,False,10
+cold,q7_group_by_merchant,aggregate 1M,1201.633,28.198,1205.1466,50.8725,0.2924,-2.3681,3.265,False,10
+cold,q8_count_distinct_desc,temp files 1M,3390.1865,387.1204,4480.1012,284.9684,32.1491,22.4601,42.6742,True,10
+cold,w1_insert_commit,write,1.9655,0.1599,1.9681,0.1778,0.1333,-6.7927,7.5003,False,10
+cold,w2_update_by_pk,write,0.9669,0.1774,0.995,0.1825,2.8988,-11.8693,20.133,False,10
+cold,w3_insert_batch_1000,bulk write,1751.9313,722.0709,1630.3401,389.4508,-6.9404,-30.1707,19.7714,False,10
+rebuild,alter_transactions_force,table rebuild 1M,2976.8333,213.0235,3566.2667,144.2093,19.8007,11.2872,28.8053,True,3
+throughput,tp_read_1thr,read throughput (ops/s),2784.6,962.4,3289.2,122.1,18.12,-7.57,60.42,False,2
+throughput,tp_read_8thr,read throughput (ops/s),4600.7,1199.0,4266.1,1517.1,-7.27,-41.39,42.26,False,2
+throughput,tp_write_1thr,write throughput (ops/s),1132.7,77.1,1124.3,104.5,-0.74,-11.52,11.14,False,2
+throughput,tp_write_8thr,write throughput (ops/s),5650.6,1417.8,5639.6,886.2,-0.19,-24.65,34.82,False,2

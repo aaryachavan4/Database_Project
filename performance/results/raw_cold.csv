@@ -1,0 +1,221 @@
+server,mode,query,category,run,reps,mean_ms,median_ms,p95_ms,errors
+encrypted,cold,q1_count_customers,small scan,1,1,16.9868,16.9868,16.9868,0
+baseline,cold,q1_count_customers,small scan,1,1,15.1653,15.1653,15.1653,0
+encrypted,cold,q2_customer_by_pk,point lookup,1,100,0.2461,0.2327,0.3361,0
+baseline,cold,q2_customer_by_pk,point lookup,1,100,0.2372,0.2317,0.256,0
+encrypted,cold,q3_accounts_of_customer,index lookup,1,100,1.3214,1.3361,2.3593,0
+baseline,cold,q3_accounts_of_customer,index lookup,1,100,1.3043,1.0609,2.5965,0
+encrypted,cold,q4_transactions_of_account,index lookup,1,50,4.4988,4.0565,8.7362,0
+baseline,cold,q4_transactions_of_account,index lookup,1,50,3.5013,3.4204,4.7726,0
+encrypted,cold,q5_sum_amount,full scan 1M,1,1,560.3755,560.3755,560.3755,0
+baseline,cold,q5_sum_amount,full scan 1M,1,1,461.9478,461.9478,461.9478,0
+encrypted,cold,q6_join_txn_account,join,1,1,152.879,152.879,152.879,0
+baseline,cold,q6_join_txn_account,join,1,1,200.6798,200.6798,200.6798,0
+encrypted,cold,q7_group_by_merchant,aggregate 1M,1,1,1179.3431,1179.3431,1179.3431,0
+baseline,cold,q7_group_by_merchant,aggregate 1M,1,1,1204.5629,1204.5629,1204.5629,0
+encrypted,cold,q8_count_distinct_desc,temp files 1M,1,1,4296.4901,4296.4901,4296.4901,0
+baseline,cold,q8_count_distinct_desc,temp files 1M,1,1,3252.9689,3252.9689,3252.9689,0
+encrypted,cold,w1_insert_commit,write,1,100,1.7128,1.3703,2.9287,0
+baseline,cold,w1_insert_commit,write,1,100,1.7726,1.6602,3.0751,0
+encrypted,cold,w2_update_by_pk,write,1,100,1.2094,1.0873,2.1613,0
+baseline,cold,w2_update_by_pk,write,1,100,1.0904,1.0221,1.8827,0
+encrypted,cold,w3_insert_batch_1000,bulk write,1,1,1522.8025,1522.8025,1522.8025,0
+baseline,cold,w3_insert_batch_1000,bulk write,1,1,1556.4067,1556.4067,1556.4067,0
+baseline,cold,q1_count_customers,small scan,2,1,9.1305,9.1305,9.1305,0
+encrypted,cold,q1_count_customers,small scan,2,1,11.0981,11.0981,11.0981,0
+baseline,cold,q2_customer_by_pk,point lookup,2,100,0.2024,0.1934,0.2523,0
+encrypted,cold,q2_customer_by_pk,point lookup,2,100,0.2168,0.2212,0.2411,0
+baseline,cold,q3_accounts_of_customer,index lookup,2,100,1.1815,1.1129,2.1698,0
+encrypted,cold,q3_accounts_of_customer,index lookup,2,100,1.3111,1.063,2.7956,0
+baseline,cold,q4_transactions_of_account,index lookup,2,50,4.9115,4.532,7.9699,0
+encrypted,cold,q4_transactions_of_account,index lookup,2,50,5.8806,5.4501,8.5335,0
+baseline,cold,q5_sum_amount,full scan 1M,2,1,646.0346,646.0346,646.0346,0
+encrypted,cold,q5_sum_amount,full scan 1M,2,1,481.8047,481.8047,481.8047,0
+baseline,cold,q6_join_txn_account,join,2,1,193.4233,193.4233,193.4233,0
+encrypted,cold,q6_join_txn_account,join,2,1,160.9549,160.9549,160.9549,0
+baseline,cold,q7_group_by_merchant,aggregate 1M,2,1,1238.1346,1238.1346,1238.1346,0
+encrypted,cold,q7_group_by_merchant,aggregate 1M,2,1,1158.7386,1158.7386,1158.7386,0
+baseline,cold,q8_count_distinct_desc,temp files 1M,2,1,3312.0681,3312.0681,3312.0681,0
+encrypted,cold,q8_count_distinct_desc,temp files 1M,2,1,4393.6613,4393.6613,4393.6613,0
+baseline,cold,w1_insert_commit,write,2,100,1.9696,1.7134,3.3379,0
+encrypted,cold,w1_insert_commit,write,2,100,2.2575,2.1248,3.5244,0
+baseline,cold,w2_update_by_pk,write,2,100,1.2287,1.1986,1.8965,0
+encrypted,cold,w2_update_by_pk,write,2,100,0.8192,0.8292,1.2614,0
+baseline,cold,w3_insert_batch_1000,bulk write,2,1,1634.0623,1634.0623,1634.0623,0
+encrypted,cold,w3_insert_batch_1000,bulk write,2,1,1631.2314,1631.2314,1631.2314,0
+encrypted,cold,q1_count_customers,small scan,3,1,19.0236,19.0236,19.0236,0
+baseline,cold,q1_count_customers,small scan,3,1,16.1159,16.1159,16.1159,0
+encrypted,cold,q2_customer_by_pk,point lookup,3,100,0.5208,0.4806,0.7531,0
+baseline,cold,q2_customer_by_pk,point lookup,3,100,0.3314,0.3389,0.4119,0
+encrypted,cold,q3_accounts_of_customer,index lookup,3,100,1.4006,1.2079,2.7157,0
+baseline,cold,q3_accounts_of_customer,index lookup,3,100,1.922,1.7813,3.0822,0
+encrypted,cold,q4_transactions_of_account,index lookup,3,50,5.6503,5.171,11.2044,0
+baseline,cold,q4_transactions_of_account,index lookup,3,50,5.3568,5.0575,7.8467,0
+encrypted,cold,q5_sum_amount,full scan 1M,3,1,552.6374,552.6374,552.6374,0
+baseline,cold,q5_sum_amount,full scan 1M,3,1,447.6282,447.6282,447.6282,0
+encrypted,cold,q6_join_txn_account,join,3,1,163.3515,163.3515,163.3515,0
+baseline,cold,q6_join_txn_account,join,3,1,186.6498,186.6498,186.6498,0
+encrypted,cold,q7_group_by_merchant,aggregate 1M,3,1,1158.1384,1158.1384,1158.1384,0
+baseline,cold,q7_group_by_merchant,aggregate 1M,3,1,1165.8961,1165.8961,1165.8961,0
+encrypted,cold,q8_count_distinct_desc,temp files 1M,3,1,4204.5818,4204.5818,4204.5818,0
+baseline,cold,q8_count_distinct_desc,temp files 1M,3,1,3041.544,3041.544,3041.544,0
+encrypted,cold,w1_insert_commit,write,3,100,2.0025,1.6955,2.6972,0
+baseline,cold,w1_insert_commit,write,3,100,2.1009,1.9142,2.7604,0
+encrypted,cold,w2_update_by_pk,write,3,100,1.3076,1.1947,1.9607,0
+baseline,cold,w2_update_by_pk,write,3,100,1.1119,1.0444,1.8055,0
+encrypted,cold,w3_insert_batch_1000,bulk write,3,1,2685.7439,2685.7439,2685.7439,0
+baseline,cold,w3_insert_batch_1000,bulk write,3,1,3793.4776,3793.4776,3793.4776,0
+baseline,cold,q1_count_customers,small scan,4,1,17.7838,17.7838,17.7838,0
+encrypted,cold,q1_count_customers,small scan,4,1,57.3769,57.3769,57.3769,0
+baseline,cold,q2_customer_by_pk,point lookup,4,100,0.7938,0.5537,2.1402,0
+encrypted,cold,q2_customer_by_pk,point lookup,4,100,0.2911,0.2759,0.423,0
+baseline,cold,q3_accounts_of_customer,index lookup,4,100,0.8576,0.8671,1.3093,0
+encrypted,cold,q3_accounts_of_customer,index lookup,4,100,1.4187,1.2697,2.389,0
+baseline,cold,q4_transactions_of_account,index lookup,4,50,7.0633,6.1548,13.494,0
+encrypted,cold,q4_transactions_of_account,index lookup,4,50,6.7301,6.3682,11.4017,0
+baseline,cold,q5_sum_amount,full scan 1M,4,1,576.8181,576.8181,576.8181,0
+encrypted,cold,q5_sum_amount,full scan 1M,4,1,523.6797,523.6797,523.6797,0
+baseline,cold,q6_join_txn_account,join,4,1,160.7278,160.7278,160.7278,0
+encrypted,cold,q6_join_txn_account,join,4,1,155.7015,155.7015,155.7015,0
+baseline,cold,q7_group_by_merchant,aggregate 1M,4,1,1195.5147,1195.5147,1195.5147,0
+encrypted,cold,q7_group_by_merchant,aggregate 1M,4,1,1161.9943,1161.9943,1161.9943,0
+baseline,cold,q8_count_distinct_desc,temp files 1M,4,1,3857.9495,3857.9495,3857.9495,0
+encrypted,cold,q8_count_distinct_desc,temp files 1M,4,1,5059.4796,5059.4796,5059.4796,0
+baseline,cold,w1_insert_commit,write,4,100,1.9552,1.6672,3.5457,0
+encrypted,cold,w1_insert_commit,write,4,100,1.7461,1.6642,2.1158,0
+baseline,cold,w2_update_by_pk,write,4,100,0.7958,0.7546,1.3557,0
+encrypted,cold,w2_update_by_pk,write,4,100,0.9158,0.8222,1.4535,0
+baseline,cold,w3_insert_batch_1000,bulk write,4,1,1473.8521,1473.8521,1473.8521,0
+encrypted,cold,w3_insert_batch_1000,bulk write,4,1,1439.8109,1439.8109,1439.8109,0
+encrypted,cold,q1_count_customers,small scan,5,1,13.0431,13.0431,13.0431,0
+baseline,cold,q1_count_customers,small scan,5,1,14.7324,14.7324,14.7324,0
+encrypted,cold,q2_customer_by_pk,point lookup,5,100,0.257,0.2052,0.3965,0
+baseline,cold,q2_customer_by_pk,point lookup,5,100,0.3893,0.4206,0.5965,0
+encrypted,cold,q3_accounts_of_customer,index lookup,5,100,1.355,1.2232,2.7637,0
+baseline,cold,q3_accounts_of_customer,index lookup,5,100,1.1728,1.0006,2.3662,0
+encrypted,cold,q4_transactions_of_account,index lookup,5,50,5.8873,6.0146,9.1453,0
+baseline,cold,q4_transactions_of_account,index lookup,5,50,4.7383,4.0998,8.8234,0
+encrypted,cold,q5_sum_amount,full scan 1M,5,1,495.2858,495.2858,495.2858,0
+baseline,cold,q5_sum_amount,full scan 1M,5,1,483.4601,483.4601,483.4601,0
+encrypted,cold,q6_join_txn_account,join,5,1,191.2717,191.2717,191.2717,0
+baseline,cold,q6_join_txn_account,join,5,1,208.4469,208.4469,208.4469,0
+encrypted,cold,q7_group_by_merchant,aggregate 1M,5,1,1208.0058,1208.0058,1208.0058,0
+baseline,cold,q7_group_by_merchant,aggregate 1M,5,1,1211.6731,1211.6731,1211.6731,0
+encrypted,cold,q8_count_distinct_desc,temp files 1M,5,1,4558.089,4558.089,4558.089,0
+baseline,cold,q8_count_distinct_desc,temp files 1M,5,1,3080.0139,3080.0139,3080.0139,0
+encrypted,cold,w1_insert_commit,write,5,100,1.8745,1.5861,2.781,0
+baseline,cold,w1_insert_commit,write,5,100,2.1072,1.972,3.0357,0
+encrypted,cold,w2_update_by_pk,write,5,100,0.9273,1.0112,1.4183,0
+baseline,cold,w2_update_by_pk,write,5,100,0.782,0.7731,1.3344,0
+encrypted,cold,w3_insert_batch_1000,bulk write,5,1,1438.3987,1438.3987,1438.3987,0
+baseline,cold,w3_insert_batch_1000,bulk write,5,1,1471.7738,1471.7738,1471.7738,0
+baseline,cold,q1_count_customers,small scan,6,1,11.826,11.826,11.826,0
+encrypted,cold,q1_count_customers,small scan,6,1,15.2123,15.2123,15.2123,0
+baseline,cold,q2_customer_by_pk,point lookup,6,100,0.5103,0.4556,0.8985,0
+encrypted,cold,q2_customer_by_pk,point lookup,6,100,0.5208,0.4089,1.0568,0
+baseline,cold,q3_accounts_of_customer,index lookup,6,100,1.1554,1.1033,2.249,0
+encrypted,cold,q3_accounts_of_customer,index lookup,6,100,1.0168,0.8237,2.3018,0
+baseline,cold,q4_transactions_of_account,index lookup,6,50,4.9316,4.671,7.4363,0
+encrypted,cold,q4_transactions_of_account,index lookup,6,50,5.9711,5.8668,8.3738,0
+baseline,cold,q5_sum_amount,full scan 1M,6,1,553.1926,553.1926,553.1926,0
+encrypted,cold,q5_sum_amount,full scan 1M,6,1,485.4065,485.4065,485.4065,0
+baseline,cold,q6_join_txn_account,join,6,1,192.1198,192.1198,192.1198,0
+encrypted,cold,q6_join_txn_account,join,6,1,205.2047,205.2047,205.2047,0
+baseline,cold,q7_group_by_merchant,aggregate 1M,6,1,1189.3008,1189.3008,1189.3008,0
+encrypted,cold,q7_group_by_merchant,aggregate 1M,6,1,1226.3971,1226.3971,1226.3971,0
+baseline,cold,q8_count_distinct_desc,temp files 1M,6,1,2974.0712,2974.0712,2974.0712,0
+encrypted,cold,q8_count_distinct_desc,temp files 1M,6,1,4420.9115,4420.9115,4420.9115,0
+baseline,cold,w1_insert_commit,write,6,100,1.7298,1.6302,2.0117,0
+encrypted,cold,w1_insert_commit,write,6,100,2.0986,1.998,3.2804,0
+baseline,cold,w2_update_by_pk,write,6,100,1.1501,1.1169,1.8572,0
+encrypted,cold,w2_update_by_pk,write,6,100,1.1049,1.0006,1.634,0
+baseline,cold,w3_insert_batch_1000,bulk write,6,1,1525.0216,1525.0216,1525.0216,0
+encrypted,cold,w3_insert_batch_1000,bulk write,6,1,1439.6896,1439.6896,1439.6896,0
+encrypted,cold,q1_count_customers,small scan,7,1,13.018,13.018,13.018,0
+baseline,cold,q1_count_customers,small scan,7,1,9.5228,9.5228,9.5228,0
+encrypted,cold,q2_customer_by_pk,point lookup,7,100,0.3978,0.2321,1.7087,0
+baseline,cold,q2_customer_by_pk,point lookup,7,100,0.3275,0.334,0.42,0
+encrypted,cold,q3_accounts_of_customer,index lookup,7,100,1.3866,1.1746,2.5082,0
+baseline,cold,q3_accounts_of_customer,index lookup,7,100,1.2387,1.1018,2.2068,0
+encrypted,cold,q4_transactions_of_account,index lookup,7,50,4.8723,4.872,6.1758,0
+baseline,cold,q4_transactions_of_account,index lookup,7,50,5.6324,5.0272,9.0959,0
+encrypted,cold,q5_sum_amount,full scan 1M,7,1,572.6531,572.6531,572.6531,0
+baseline,cold,q5_sum_amount,full scan 1M,7,1,531.5647,531.5647,531.5647,0
+encrypted,cold,q6_join_txn_account,join,7,1,187.7188,187.7188,187.7188,0
+baseline,cold,q6_join_txn_account,join,7,1,232.8087,232.8087,232.8087,0
+encrypted,cold,q7_group_by_merchant,aggregate 1M,7,1,1199.4501,1199.4501,1199.4501,0
+baseline,cold,q7_group_by_merchant,aggregate 1M,7,1,1169.3499,1169.3499,1169.3499,0
+encrypted,cold,q8_count_distinct_desc,temp files 1M,7,1,4140.6427,4140.6427,4140.6427,0
+baseline,cold,q8_count_distinct_desc,temp files 1M,7,1,3697.7915,3697.7915,3697.7915,0
+encrypted,cold,w1_insert_commit,write,7,100,2.0287,1.6165,3.379,0
+baseline,cold,w1_insert_commit,write,7,100,2.1471,2.132,3.0451,0
+encrypted,cold,w2_update_by_pk,write,7,100,0.9046,0.6252,1.2581,0
+baseline,cold,w2_update_by_pk,write,7,100,0.8434,0.7447,1.5861,0
+encrypted,cold,w3_insert_batch_1000,bulk write,7,1,1444.9638,1444.9638,1444.9638,0
+baseline,cold,w3_insert_batch_1000,bulk write,7,1,1481.353,1481.353,1481.353,0
+baseline,cold,q1_count_customers,small scan,8,1,10.547,10.547,10.547,0
+encrypted,cold,q1_count_customers,small scan,8,1,12.5515,12.5515,12.5515,0
+baseline,cold,q2_customer_by_pk,point lookup,8,100,0.4056,0.3466,0.6013,0
+encrypted,cold,q2_customer_by_pk,point lookup,8,100,0.3411,0.3094,0.5117,0
+baseline,cold,q3_accounts_of_customer,index lookup,8,100,1.4317,1.2046,3.2802,0
+encrypted,cold,q3_accounts_of_customer,index lookup,8,100,1.1378,0.9547,2.7883,0
+baseline,cold,q4_transactions_of_account,index lookup,8,50,4.3234,4.1273,6.1732,0
+encrypted,cold,q4_transactions_of_account,index lookup,8,50,4.2937,4.1448,6.3538,0
+baseline,cold,q5_sum_amount,full scan 1M,8,1,473.4187,473.4187,473.4187,0
+encrypted,cold,q5_sum_amount,full scan 1M,8,1,466.5024,466.5024,466.5024,0
+baseline,cold,q6_join_txn_account,join,8,1,177.5445,177.5445,177.5445,0
+encrypted,cold,q6_join_txn_account,join,8,1,163.3828,163.3828,163.3828,0
+baseline,cold,q7_group_by_merchant,aggregate 1M,8,1,1185.8335,1185.8335,1185.8335,0
+encrypted,cold,q7_group_by_merchant,aggregate 1M,8,1,1180.3541,1180.3541,1180.3541,0
+baseline,cold,q8_count_distinct_desc,temp files 1M,8,1,2997.7735,2997.7735,2997.7735,0
+encrypted,cold,q8_count_distinct_desc,temp files 1M,8,1,4292.0373,4292.0373,4292.0373,0
+baseline,cold,w1_insert_commit,write,8,100,1.8816,1.6448,2.9147,0
+encrypted,cold,w1_insert_commit,write,8,100,1.7961,1.7809,2.3988,0
+baseline,cold,w2_update_by_pk,write,8,100,1.0323,0.9698,1.5939,0
+encrypted,cold,w2_update_by_pk,write,8,100,0.7284,0.7714,1.0753,0
+baseline,cold,w3_insert_batch_1000,bulk write,8,1,1405.1748,1405.1748,1405.1748,0
+encrypted,cold,w3_insert_batch_1000,bulk write,8,1,1801.5033,1801.5033,1801.5033,0
+encrypted,cold,q1_count_customers,small scan,9,1,15.3484,15.3484,15.3484,0
+baseline,cold,q1_count_customers,small scan,9,1,11.1599,11.1599,11.1599,0
+encrypted,cold,q2_customer_by_pk,point lookup,9,100,0.5724,0.5054,1.0147,0
+baseline,cold,q2_customer_by_pk,point lookup,9,100,1.0008,0.8442,2.4439,0
+encrypted,cold,q3_accounts_of_customer,index lookup,9,100,1.4378,1.3491,2.6289,0
+baseline,cold,q3_accounts_of_customer,index lookup,9,100,1.2851,1.2591,2.0065,0
+encrypted,cold,q4_transactions_of_account,index lookup,9,50,5.1455,4.984,7.0175,0
+baseline,cold,q4_transactions_of_account,index lookup,9,50,4.6391,4.4727,7.6752,0
+encrypted,cold,q5_sum_amount,full scan 1M,9,1,475.744,475.744,475.744,0
+baseline,cold,q5_sum_amount,full scan 1M,9,1,482.7126,482.7126,482.7126,0
+encrypted,cold,q6_join_txn_account,join,9,1,180.3761,180.3761,180.3761,0
+baseline,cold,q6_join_txn_account,join,9,1,164.511,164.511,164.511,0
+encrypted,cold,q7_group_by_merchant,aggregate 1M,9,1,1266.5515,1266.5515,1266.5515,0
+baseline,cold,q7_group_by_merchant,aggregate 1M,9,1,1200.085,1200.085,1200.085,0
+encrypted,cold,q8_count_distinct_desc,temp files 1M,9,1,4768.203,4768.203,4768.203,0
+baseline,cold,q8_count_distinct_desc,temp files 1M,9,1,4008.0068,4008.0068,4008.0068,0
+encrypted,cold,w1_insert_commit,write,9,100,2.0896,1.8906,3.309,0
+baseline,cold,w1_insert_commit,write,9,100,2.164,2.1133,3.1618,0
+encrypted,cold,w2_update_by_pk,write,9,100,1.1217,0.9626,1.5396,0
+baseline,cold,w2_update_by_pk,write,9,100,0.9098,0.8882,1.4161,0
+encrypted,cold,w3_insert_batch_1000,bulk write,9,1,1425.7556,1425.7556,1425.7556,0
+baseline,cold,w3_insert_batch_1000,bulk write,9,1,1685.6766,1685.6766,1685.6766,0
+baseline,cold,q1_count_customers,small scan,10,1,11.118,11.118,11.118,0
+encrypted,cold,q1_count_customers,small scan,10,1,26.2979,26.2979,26.2979,0
+baseline,cold,q2_customer_by_pk,point lookup,10,100,0.2812,0.3061,0.3939,0
+encrypted,cold,q2_customer_by_pk,point lookup,10,100,0.4416,0.4759,0.5056,0
+baseline,cold,q3_accounts_of_customer,index lookup,10,100,1.1877,1.0415,2.1532,0
+encrypted,cold,q3_accounts_of_customer,index lookup,10,100,1.4372,1.336,2.7481,0
+baseline,cold,q4_transactions_of_account,index lookup,10,50,5.1933,4.7717,8.379,0
+encrypted,cold,q4_transactions_of_account,index lookup,10,50,4.1645,4.0822,6.6969,0
+baseline,cold,q5_sum_amount,full scan 1M,10,1,447.7033,447.7033,447.7033,0
+encrypted,cold,q5_sum_amount,full scan 1M,10,1,452.352,452.352,452.352,0
+baseline,cold,q6_join_txn_account,join,10,1,166.4675,166.4675,166.4675,0
+encrypted,cold,q6_join_txn_account,join,10,1,186.972,186.972,186.972,0
+baseline,cold,q7_group_by_merchant,aggregate 1M,10,1,1255.9793,1255.9793,1255.9793,0
+encrypted,cold,q7_group_by_merchant,aggregate 1M,10,1,1312.493,1312.493,1312.493,0
+baseline,cold,q8_count_distinct_desc,temp files 1M,10,1,3679.678,3679.678,3679.678,0
+encrypted,cold,q8_count_distinct_desc,temp files 1M,10,1,4666.9156,4666.9156,4666.9156,0
+baseline,cold,w1_insert_commit,write,10,100,1.8266,1.6069,2.503,0
+encrypted,cold,w1_insert_commit,write,10,100,2.0744,1.994,4.1749,0
+baseline,cold,w2_update_by_pk,write,10,100,0.7251,0.724,1.1105,0
+encrypted,cold,w2_update_by_pk,write,10,100,0.9109,0.9377,1.6107,0
+baseline,cold,w3_insert_batch_1000,bulk write,10,1,1492.5146,1492.5146,1492.5146,0
+encrypted,cold,w3_insert_batch_1000,bulk write,10,1,1473.5014,1473.5014,1473.5014,0

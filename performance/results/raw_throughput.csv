@@ -1,0 +1,17 @@
+server,mode,query,category,run,threads,ops,errors,ops_per_sec,mean_ms,p95_ms
+baseline,throughput,tp_read_1thr,read throughput,1,1,27727,0,3465.2,0.2882,0.427
+encrypted,throughput,tp_read_1thr,read throughput,1,1,27009,0,3375.5,0.2958,0.4828
+baseline,throughput,tp_read_8thr,read throughput,1,8,43695,0,5448.5,1.4645,2.7471
+encrypted,throughput,tp_read_8thr,read throughput,1,8,42895,0,5338.8,1.4915,2.7948
+baseline,throughput,tp_write_1thr,write throughput,1,1,9500,0,1187.2,0.8414,1.4652
+encrypted,throughput,tp_write_1thr,write throughput,1,1,8405,0,1050.4,0.9511,1.4776
+baseline,throughput,tp_write_8thr,write throughput,1,8,53290,0,6653.1,1.2007,1.6144
+encrypted,throughput,tp_write_8thr,write throughput,1,8,50187,0,6266.3,1.2748,1.7019
+encrypted,throughput,tp_read_1thr,read throughput,2,1,25628,0,3202.8,0.3117,0.4816
+baseline,throughput,tp_read_1thr,read throughput,2,1,16840,0,2104.1,0.4744,0.8521
+encrypted,throughput,tp_read_8thr,read throughput,2,8,25580,0,3193.3,2.5016,4.9597
+baseline,throughput,tp_read_8thr,read throughput,2,8,30080,0,3752.9,2.1275,4.2562
+encrypted,throughput,tp_write_1thr,write throughput,2,1,9588,0,1198.2,0.8338,1.3021
+baseline,throughput,tp_write_1thr,write throughput,2,1,8627,0,1078.1,0.9266,1.4657
+encrypted,throughput,tp_write_8thr,write throughput,2,8,40159,0,5013.0,1.5932,2.2307
+baseline,throughput,tp_write_8thr,write throughput,2,8,37248,0,4648.0,1.7177,2.3436
