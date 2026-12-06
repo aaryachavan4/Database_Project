@@ -144,7 +144,7 @@ def write_outputs(lat, tp):
     lines = []
     for mode, title in (("hot", "Hot cache (1 GB buffer pool, data in memory)"),
                         ("cold", "Cold cache (32 MB buffer pool, pages read from disk and decrypted)"),
-                        ("rebuild", "Table rebuild: ALTER TABLE transactions FORCE (1M rows)")):
+                        ("rebuild", "Table rebuild: ALTER TABLE transactions FORCE (1M rows, earlier load script)")):
         rows = [r for r in lat if r["mode"] == mode]
         if not rows:
             continue

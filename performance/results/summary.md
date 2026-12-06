@@ -34,7 +34,7 @@
 | `w3_insert_batch_1000` | bulk write | 1,751.9 ± 722.1 | 1,630.3 ± 389.5 | **-6.9%** | -30.2% to +19.8% | no (noise) |
 | **All queries** | geometric mean | | | **+5.0%** | | |
 
-### Table rebuild: ALTER TABLE transactions FORCE (1M rows)
+### Table rebuild: ALTER TABLE transactions FORCE (1M rows, earlier load script)
 
 | Query | Type | Baseline s (± sd) | Encrypted s (± sd) | Overhead | 95% CI | Significant? |
 |---|---|---:|---:|---:|---:|:---:|
