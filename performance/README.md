@@ -36,7 +36,7 @@ The findings and numbers are in **[analysis.md](analysis.md)**. The chart is **[
 | `hot` (1 GB buffer pool) | Normal case: the 1M-row data set fits in memory, so pages are decrypted once and then cached |
 | `cold` (32 MB buffer pool) | Worst case: most pages are read from disk and **decrypted on every read**; dirty pages are encrypted on every flush |
 | `throughput` | Concurrent clients (1 and 8) doing primary-key reads, or single-row insert + commit, for a fixed time |
-| `rebuild` | `ALTER TABLE transactions FORCE`, the cost of (re)writing and encrypting all 1M rows |
+| `rebuild` | `ALTER TABLE transactions FORCE`, the cost of (re)writing and encrypting all 1M rows (1M-row data from the earlier load script) |
 
 ## How to run it
 

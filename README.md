@@ -166,6 +166,7 @@ This confirmed successful Vault integration and online key rotation.
 Detailed Vault setup instructions, verification commands, and rotation results are available in `vault/README.md`.
 
 ## Part 3: Performance (Person 3: Lilian)
+Performance cost of encryption at rest, with the full write-up in [performance/README.md](performance/README.md).
 
 ## Part 4: Security Testing (Person 4: Aarya)
 
